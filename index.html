@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+    <title>Chedde Ramya Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="responsive.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <div class="logo" data-aos="zoom-in" data-aos-duration="1000">
+                <span>Chedde Ramya</span>
+            </div>
+            <div class="links">
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="100"><a href="#">Home</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200"><a href="#about">About</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="400"><a href="#skills">Skills</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="400"><a href="#">Education</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="400"><a href="#">Projects</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="300"><a href="#">Certificates</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="400"><a href="#">Experience</a></div>
+                <div class="link contact-btn" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="600"><a href="#">Contact Us</a></div>
+            </div>
+            <i class="fa-solid fa-bars hamburg" onclick="hamburg()"></i>
+        </div>
+        <div class="dropdown">
+            <div class="links">
+                <a href="#">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#">Education</a>
+                <a href="#">Projects</a>
+                <a href="#">Certificates</a>
+                <a href="#">Experience</a>
+                <a href="#">Contact Us</a>
+                <i class="fa-solid fa-xmark cancel" onclick="cancel()"></i>
+            </div>
+        </div>
+    </nav>
+    
+        <section>
+            <div class="main-container">
+                <div class="image" data-aos="zoom-in-right" data-aos-duration="2500">
+                    <img src="img.jpg" alt="Chedde Ramya">
+                </div>
+                <div class="content">
+                    <h1 data-aos="fade-left" data-aos-duration="1000" data-aos-delay="800">Hey I'm <span>Chedde Ramya</span></h1>
+                    <div class="typewriter" data-aos="fade-right" data-aos-duration="1000" data-aos-delay="900">I'm <span>Developer</span></div>
+                    <p data-aos="flip-up" data-aos-duration="1000" data-aos-delay="1000"></p>
+                    <div class="social-links" data-aos="flip-down" data-aos-duration="1000" data-aos-delay="1200">
+                        <a href="https://github.com/Chedderamya" target="_blank"><i class="fa-brands fa-github"></i></a>
+                        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="#"><i class="fa-brands fa-telegram"></i></a>
+                        <a href="#"><i class="fa-solid fa-envelope"></i></a>
+                        <a href="#"><i class="fa-solid fa-phone"></i></a>
+                    </div>
+                    <div class="btn" data-aos="zoom-out-left" data-aos-duration="1000" data-aos-delay="1300">
+                        <div style="display:flex; gap:8px;">
+                          <div style="display:flex; flex-direction:column; align-items:flex-start; gap:8px;">
+                            <a href="ramya resume.pdf" download style="width:100%;">
+                              <button style="width:100%;">Download Resume</button>
+                            </a>
+                            <button onclick="showAboutSkills()" style="width:100%;">About & Skills</button>
+                          </div>
+                        </div>
+                    </div>
+                    <!-- About & Skills section with slides -->
+                    <div class="about-skills-section">
+<!-- Modal for About & Skills -->
+<div id="aboutSkillsModal" class="modal" style="display:none; position:fixed; top:0; left:0; width:100vw; height:100vh; background:rgba(0,0,0,0.6); z-index:9999; justify-content:center; align-items:center;">
+  <div class="modal-content" style="background:#faf7f7; padding:30px 20px; border-radius:10px; max-width:400px; width:90%; box-shadow:0 2px 20px rgba(0,0,0,0.2); position:relative; display:flex; flex-direction:column; align-items:center;">
+    <span onclick="closeAboutSkills()" style="position:absolute; top:10px; right:15px; font-size:1.5rem; cursor:pointer;">&times;</span>
+    <div id="aboutSkillsSlides">
+      <div class="about-slide" id="aboutSlide1" style="display:block;">
+        <h2>About Me</h2>
+        <ul style="list-style:none; padding:0; margin:0; color:#333; font-size:1.05rem;">
+          <li style="margin-bottom:18px;">
+            I am an Electronics and Communication Engineering (ECE) student with a strong interest in software development and problem-solving.<br>
+            <strong> knowledge:</strong> Java, HTML, CSS, ReactJS, SQL.<br>
+            <strong>Basic understanding:</strong> Advanced Java, Python, C.<br>
+            <span style="color:#888; font-size:0.98rem;"></span>
+            Enjoys learning new technologies and building practical solutions.
+          </li>
+          <li style="margin-bottom:18px;">
+            <strong>Soft Skills:</strong> Leadership, Problem Solving, Event Management, Time Management.
+          </li>
+        </ul>
+      </div>
+      <div class="about-slide" id="aboutSlide2" style="display:none;">
+        <h2>Skills</h2>
+        <ul style="list-style:none; padding:0; margin:0; color:#333; font-size:1.05rem;">
+          <li style="margin-bottom:18px;">Java</li>
+          <li style="margin-bottom:18px;">JavaScript</li>
+          <li style="margin-bottom:18px;">HTML</li>
+          <li style="margin-bottom:18px;">CSS</li>
+          <li style="margin-bottom:18px;">ReactJS</li>
+          <li style="margin-bottom:18px;">SQL</li>
+        </ul>
+      </div>
+    </div>
+    <div style="margin-top:20px; display:flex; gap:10px;">
+      <button onclick="showAboutSkillsSlide(1)" id="aboutBtn" style="padding:6px 18px; border-radius:5px; border:none; background:#eee; cursor:pointer;">About</button>
+      <button onclick="showAboutSkillsSlide(2)" id="skillsBtn" style="padding:6px 18px; border-radius:5px; border:none; background:#eee; cursor:pointer;">Skills</button>
+    </div>
+  </div>
+</div>
+                    <!-- End About & Skills section -->
+                    <div class="btn" data-aos="zoom-out-left" data-aos-duration="1000" data-aos-delay="1365">
+                        <button onclick="showEducationModal()">Education & Projects</button>
+                    </div>
+                    <div class="btn" data-aos="zoom-out-left" data-aos-duration="1000" data-aos-delay="1350">
+                        <button onclick="showCertificateModal()">Certificates & Experience</button>
+                    </div>
+                </div>
+            </div>
+                </div>
+            </div>
+        </section>
+        <div class="btn" data-aos="zoom-out-left" data-aos-duration="1000" data-aos-delay="1360">
+                        <button onclick="showCertificate()">Certificates & Experience</button>
+                    </div>
+                    <!-- Modal for Education -->
+                    <!-- Modal for Certificates -->
+                    <div id="certificateModal" class="modal" style="display:none; position:fixed; top:0; left:0; width:100vw; height:100vh; background:rgba(0,0,0,0.6); z-index:9999; justify-content:center; align-items:center;">
+                      <div class="modal-content" style="background:#faf7f7; padding:30px 20px; border-radius:10px; max-width:400px; width:90%; box-shadow:0 2px 20px rgba(0,0,0,0.2); position:relative; display:flex; flex-direction:column; align-items:center;">
+                        <span onclick="closeCertificateModal()" style="position:absolute; top:10px; right:15px; font-size:1.5rem; cursor:pointer;">&times;</span>
+                        <div id="certificateSlides">
+                          <div class="certificate-slide" id="certificateSlide1" style="display:block;">
+                            <h2>Certificates</h2>
+                            <ul style="list-style:none; padding:0; margin:0; color:#333; font-size:1.05rem;">
+                              <li style="margin-bottom:18px;"><strong>NPTEL:</strong> in Transducer for Instrumentation & Introduction to Environmental Economics (2025)</li>
+                              <li style="margin-bottom:18px;"><strong>SkillDzire:</strong> VLSI</li>
+                              <li style="margin-bottom:18px;"><strong>ISRO:</strong> Space Science and Technology Awareness Training, Remote Sensing of Soils: Mapping, Classification and Evaluation for Agricultural Land Use Planning.</li>
+                              <li style="margin-bottom:18px;"><strong>Internship:</strong> Full-Stack Development.</li>
+                            </ul>
+                            <div style="margin-top:18px;">
+                              <a href="doc1.pdf" download>
+                                <button style="width:100%;">Download Certificate</button>
+                              </a>
+                            </div>
+                          </div>
+                          <div class="certificate-slide" id="certificateSlide2" style="display:none;">
+                            <h2>Experience</h2>
+                            <div style="color:#333; font-size:1.05rem; margin-bottom:18px;">
+                              I’m a fresher, so I don’t have job experience yet. But I’ve done projects in Java, ReactJS, HTML, CSS, and SQL, and I know a bit of Python and C. These helped me practice my skills, and I’m ready to learn more by working on real projects.
+                            </div>
+                          </div>
+                        </div>
+                        <div style="margin-top:20px; display:flex; gap:10px;">
+                          <button onclick="showCertificateSlide(1)" id="certificateBtn" style="padding:6px 18px; border-radius:5px; border:none; background:#eee; cursor:pointer;">Certificate</button>
+                          <button onclick="showCertificateSlide(2)" id="experienceBtn" style="padding:6px 18px; border-radius:5px; border:none; background:#eee; cursor:pointer;">Experience</button>
+                        </div>
+                      </div>
+                    </div>
+                    <div id="educationModal" class="modal">
+                      <div class="modal-content">
+                        <span onclick="closeEducationModal()" style="position:absolute; top:10px; right:15px; font-size:1.5rem; cursor:pointer;">&times;</span>
+                        <div id="eduProjectSlides">
+                          <div class="edu-slide" id="eduSlide1" style="display:block;">
+                            <h2>Education</h2>
+                            <ul style="list-style:none; padding:0; margin:0; color:#333; font-size:1.05rem;">
+                              <li style="margin-bottom:18px;">
+                                <strong>St Johns College of Engineering and Technology</strong><br>
+                                Yerrakota, Andhra Pradesh, India<br>
+                                Bachelor of Technology (B.Tech) in Electronics and Communication Engineering; GPA: 8.2<br>
+                                <span style="color:#888; font-size:0.98rem;">2022 – 2026</span>
+                              </li>
+                              <li style="margin-bottom:18px;">
+                                <strong>Deeksha Junior College</strong><br>
+                                Yemmiganur, Andhra Pradesh, India<br>
+                                Intermediate in MPC; GPA: 7.5<br>
+                                <span style="color:#888; font-size:0.98rem;">2020 – 2022</span>
+                              </li>
+                              <li style="margin-bottom:18px;">
+                                <strong>MSZP Girls High School</strong><br>
+                                Yemmiganur, Andhra Pradesh, India<br>
+                                SSC; CGPA: 9.5<br>
+                                <span style="color:#888; font-size:0.98rem;">2016 – 2020</span>
+                              </li>
+                            </ul>
+                          </div>
+                          <div class="edu-slide" id="eduSlide2" style="display:none;">
+                            <h2>Projects</h2>
+                            <ul style="list-style:none; padding:0; margin:0; color:#333; font-size:1.05rem;">
+                              <li style="margin-bottom:18px;">Community Service Project: Health</li>
+                              <li style="margin-bottom:18px;">HTML: Zerodha Webpage</li>
+                            </ul>
+                          </div>
+                        </div>
+                        <div style="margin-top:20px; display:flex; gap:10px;">
+                          <button onclick="showEduProjectSlide(1)" id="eduBtn" style="padding:6px 18px; border-radius:5px; border:none; background:#eee; cursor:pointer;">Education</button>
+                          <button onclick="showEduProjectSlide(2)" id="projectBtn" style="padding:6px 18px; border-radius:5px; border:none; background:#eee; cursor:pointer;">Projects</button>
+                        </div>
+                      </div>
+                    </div>
+        <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+        <script>
+          function showCertificateSlide(n) {
+            document.getElementById('certificateSlide1').style.display = n === 1 ? 'block' : 'none';
+            document.getElementById('certificateSlide2').style.display = n === 2 ? 'block' : 'none';
+            document.getElementById('certificateBtn').style.background = n === 1 ? '#d1e7ff' : '#eee';
+            document.getElementById('experienceBtn').style.background = n === 2 ? '#d1e7ff' : '#eee';
+          }
+          function closeEducationModal() {
+            document.getElementById('educationModal').style.display = 'none';
+          }
+          AOS.init({offset:0});
+          function hamburg(){
+              const navbar = document.querySelector(".dropdown")
+              navbar.style.transform = "translateY(0px)"
+          }
+          function cancel(){
+              const navbar = document.querySelector(".dropdown")
+              navbar.style.transform = "translateY(-500px)"
+          }
+          function showAboutSkills() {
+            document.getElementById('aboutSkillsModal').style.display = 'flex';
+            showSlide(1);
+          }
+          function closeAboutSkills() {
+            document.getElementById('aboutSkillsModal').style.display = 'none';
+          }
+          function showAboutSkillsSlide(n) {
+            document.getElementById('aboutSlide1').style.display = n === 1 ? 'block' : 'none';
+            document.getElementById('aboutSlide2').style.display = n === 2 ? 'block' : 'none';
+            document.getElementById('aboutBtn').classList.toggle('active', n === 1);
+            document.getElementById('skillsBtn').classList.toggle('active', n === 2);
+          }
+          function showEduProjectSlide(n) {
+            document.getElementById('eduSlide1').style.display = n === 1 ? 'block' : 'none';
+            document.getElementById('eduSlide2').style.display = n === 2 ? 'block' : 'none';
+            document.getElementById('eduBtn').style.background = n === 1 ? '#d1e7ff' : '#eee';
+            document.getElementById('projectBtn').style.background = n === 2 ? '#d1e7ff' : '#eee';
+          }
+          function showEducationModal() {
+            document.getElementById('educationModal').style.display = 'flex';
+              document.getElementById('eduSlide1').style.display = 'block';
+              document.getElementById('eduSlide2').style.display = 'none';
+              document.getElementById('eduBtn').style.background = '#d1e7ff';
+              document.getElementById('projectBtn').style.background = '#eee';
+          }
+          function closeEducationModal() {
+            document.getElementById('educationModal').style.display = 'none';
+          }
+  function showCertificateModal() {
+    document.getElementById('certificateModal').style.display = 'flex';
+  }
+  function closeCertificateModal() {
+    document.getElementById('certificateModal').style.display = 'none';
+  }
+        </script>
+</body>
+</html>

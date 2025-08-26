@@ -1,0 +1,61 @@
+/* Add responsive styles for mobile and tablet */
+@media (max-width: 1024px) {
+  .main-container {
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+  }
+  .image img {
+    width: 80vw;
+    max-width: 350px;
+    height: auto;
+  }
+  .content {
+    width: 100%;
+    text-align: center;
+    margin-top: 20px;
+  }
+  nav .links {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  nav .link {
+    margin: 8px 12px;
+  }
+}
+
+@media (max-width: 600px) {
+  .main-container {
+    padding: 10px;
+  }
+  .image img {
+    width: 100vw;
+    max-width: 220px;
+  }
+  .content h1 {
+    font-size: 1.5rem;
+  }
+  .typewriter {
+    font-size: 1rem;
+  }
+  .btn button {
+    font-size: 1rem;
+    padding: 8px 18px;
+  }
+  nav .nav-container {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 10px;
+  }
+  nav .links {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  nav .link {
+    margin: 6px 0;
+  }
+  .dropdown .links {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
